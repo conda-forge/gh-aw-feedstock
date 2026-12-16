@@ -1,5 +1,5 @@
 context:
-  version: "1.4.13"
+  version: "1.4.14"
 
 package:
   name: gh-aw
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://github.com/github/gh-aw/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: e3f19136b559e5aa591a19789140f92e8e31d52ee7a14a98d2238fc0a3238286
+    sha256: a1dbec315a07b8437415c80343c5fadf20eaae51e558a874a00fbbef9a1fac1a
     target_directory: src
   - url: https://raw.githubusercontent.com/inconshreveable/mousetrap/v1.1.0/LICENSE
     sha256: 4819582701f150b28a563a6cd8ed0bf5a754e3c67b90ad38d78ba4131bf77795
